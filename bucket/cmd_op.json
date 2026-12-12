@@ -1,12 +1,12 @@
 {
-    "version": "1.3.4",
+    "version": "1.5.0",
     "description": "The Office suite built for AI agents: create, read, and edit Word, Excel, and PowerPoint from one self-contained binary.",
     "homepage": "https://github.com/karlmoriaty/office-command-operate",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/karlmoriaty/office-command-operate/releases/download/v1.3.4/cmd_op-win-x64.exe",
-            "hash": "c12f679c5b46e2ace60e200a6da02e317796c19dd6ca7cc756cfacb54ee6aecb",
+            "url": "https://github.com/karlmoriaty/office-command-operate/releases/download/v1.5.0/cmd_op-win-x64.exe",
+            "hash": "009038193a126ab98a822c7d5d41ced8e1dd243b9aa61b8d4371efde5a70543d",
             "bin": [
                 [
                     "cmd_op-win-x64.exe",
@@ -15,8 +15,8 @@
             ]
         },
         "arm64": {
-            "url": "https://github.com/karlmoriaty/office-command-operate/releases/download/v1.3.4/cmd_op-win-arm64.exe",
-            "hash": "4b279ef28199c2cabb9aafa9043e956af69e877ce1d8d96b0143c58420e4ab55",
+            "url": "https://github.com/karlmoriaty/office-command-operate/releases/download/v1.5.0/cmd_op-win-arm64.exe",
+            "hash": "cc1d748b0ac7d2fec1910d2c5c75881a2ba49c3268c7460f297deceab258609f",
             "bin": [
                 [
                     "cmd_op-win-arm64.exe",
